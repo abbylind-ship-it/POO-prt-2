@@ -1,0 +1,14 @@
+C:\Users\WINDOWS\Documents\IAR\POO Pt.2\04-Polimorfismo\PracticaFiguras\bin\Debug\net10.0\PracticaFiguras.exe
+C:\Users\WINDOWS\Documents\IAR\POO Pt.2\04-Polimorfismo\PracticaFiguras\bin\Debug\net10.0\PracticaFiguras.deps.json
+C:\Users\WINDOWS\Documents\IAR\POO Pt.2\04-Polimorfismo\PracticaFiguras\bin\Debug\net10.0\PracticaFiguras.runtimeconfig.json
+C:\Users\WINDOWS\Documents\IAR\POO Pt.2\04-Polimorfismo\PracticaFiguras\bin\Debug\net10.0\PracticaFiguras.dll
+C:\Users\WINDOWS\Documents\IAR\POO Pt.2\04-Polimorfismo\PracticaFiguras\bin\Debug\net10.0\PracticaFiguras.pdb
+C:\Users\WINDOWS\Documents\IAR\POO Pt.2\04-Polimorfismo\PracticaFiguras\obj\Debug\net10.0\PracticaFiguras.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\WINDOWS\Documents\IAR\POO Pt.2\04-Polimorfismo\PracticaFiguras\obj\Debug\net10.0\PracticaFiguras.AssemblyInfoInputs.cache
+C:\Users\WINDOWS\Documents\IAR\POO Pt.2\04-Polimorfismo\PracticaFiguras\obj\Debug\net10.0\PracticaFiguras.AssemblyInfo.cs
+C:\Users\WINDOWS\Documents\IAR\POO Pt.2\04-Polimorfismo\PracticaFiguras\obj\Debug\net10.0\PracticaFiguras.csproj.CoreCompileInputs.cache
+C:\Users\WINDOWS\Documents\IAR\POO Pt.2\04-Polimorfismo\PracticaFiguras\obj\Debug\net10.0\PracticaFiguras.dll
+C:\Users\WINDOWS\Documents\IAR\POO Pt.2\04-Polimorfismo\PracticaFiguras\obj\Debug\net10.0\refint\PracticaFiguras.dll
+C:\Users\WINDOWS\Documents\IAR\POO Pt.2\04-Polimorfismo\PracticaFiguras\obj\Debug\net10.0\PracticaFiguras.pdb
+C:\Users\WINDOWS\Documents\IAR\POO Pt.2\04-Polimorfismo\PracticaFiguras\obj\Debug\net10.0\PracticaFiguras.genruntimeconfig.cache
+C:\Users\WINDOWS\Documents\IAR\POO Pt.2\04-Polimorfismo\PracticaFiguras\obj\Debug\net10.0\ref\PracticaFiguras.dll

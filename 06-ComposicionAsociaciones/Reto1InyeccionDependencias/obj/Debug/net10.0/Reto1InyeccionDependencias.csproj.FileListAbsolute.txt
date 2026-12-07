@@ -1,0 +1,14 @@
+C:\Users\WINDOWS\Documents\IAR\POO Pt.2\06-ComposicionAsociaciones\Reto1InyeccionDependencias\bin\Debug\net10.0\Reto1InyeccionDependencias.exe
+C:\Users\WINDOWS\Documents\IAR\POO Pt.2\06-ComposicionAsociaciones\Reto1InyeccionDependencias\bin\Debug\net10.0\Reto1InyeccionDependencias.deps.json
+C:\Users\WINDOWS\Documents\IAR\POO Pt.2\06-ComposicionAsociaciones\Reto1InyeccionDependencias\bin\Debug\net10.0\Reto1InyeccionDependencias.runtimeconfig.json
+C:\Users\WINDOWS\Documents\IAR\POO Pt.2\06-ComposicionAsociaciones\Reto1InyeccionDependencias\bin\Debug\net10.0\Reto1InyeccionDependencias.dll
+C:\Users\WINDOWS\Documents\IAR\POO Pt.2\06-ComposicionAsociaciones\Reto1InyeccionDependencias\bin\Debug\net10.0\Reto1InyeccionDependencias.pdb
+C:\Users\WINDOWS\Documents\IAR\POO Pt.2\06-ComposicionAsociaciones\Reto1InyeccionDependencias\obj\Debug\net10.0\Reto1InyeccionDependencias.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\WINDOWS\Documents\IAR\POO Pt.2\06-ComposicionAsociaciones\Reto1InyeccionDependencias\obj\Debug\net10.0\Reto1InyeccionDependencias.AssemblyInfoInputs.cache
+C:\Users\WINDOWS\Documents\IAR\POO Pt.2\06-ComposicionAsociaciones\Reto1InyeccionDependencias\obj\Debug\net10.0\Reto1InyeccionDependencias.AssemblyInfo.cs
+C:\Users\WINDOWS\Documents\IAR\POO Pt.2\06-ComposicionAsociaciones\Reto1InyeccionDependencias\obj\Debug\net10.0\Reto1InyeccionDependencias.csproj.CoreCompileInputs.cache
+C:\Users\WINDOWS\Documents\IAR\POO Pt.2\06-ComposicionAsociaciones\Reto1InyeccionDependencias\obj\Debug\net10.0\Reto1InyeccionDependencias.dll
+C:\Users\WINDOWS\Documents\IAR\POO Pt.2\06-ComposicionAsociaciones\Reto1InyeccionDependencias\obj\Debug\net10.0\refint\Reto1InyeccionDependencias.dll
+C:\Users\WINDOWS\Documents\IAR\POO Pt.2\06-ComposicionAsociaciones\Reto1InyeccionDependencias\obj\Debug\net10.0\Reto1InyeccionDependencias.pdb
+C:\Users\WINDOWS\Documents\IAR\POO Pt.2\06-ComposicionAsociaciones\Reto1InyeccionDependencias\obj\Debug\net10.0\Reto1InyeccionDependencias.genruntimeconfig.cache
+C:\Users\WINDOWS\Documents\IAR\POO Pt.2\06-ComposicionAsociaciones\Reto1InyeccionDependencias\obj\Debug\net10.0\ref\Reto1InyeccionDependencias.dll

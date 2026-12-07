@@ -1,0 +1,14 @@
+C:\Users\WINDOWS\Documents\IAR\POO Pt.2\05-AbstraccionInterfaces\PracticaNotificaciones\bin\Debug\net10.0\PracticaNotificaciones.exe
+C:\Users\WINDOWS\Documents\IAR\POO Pt.2\05-AbstraccionInterfaces\PracticaNotificaciones\bin\Debug\net10.0\PracticaNotificaciones.deps.json
+C:\Users\WINDOWS\Documents\IAR\POO Pt.2\05-AbstraccionInterfaces\PracticaNotificaciones\bin\Debug\net10.0\PracticaNotificaciones.runtimeconfig.json
+C:\Users\WINDOWS\Documents\IAR\POO Pt.2\05-AbstraccionInterfaces\PracticaNotificaciones\bin\Debug\net10.0\PracticaNotificaciones.dll
+C:\Users\WINDOWS\Documents\IAR\POO Pt.2\05-AbstraccionInterfaces\PracticaNotificaciones\bin\Debug\net10.0\PracticaNotificaciones.pdb
+C:\Users\WINDOWS\Documents\IAR\POO Pt.2\05-AbstraccionInterfaces\PracticaNotificaciones\obj\Debug\net10.0\PracticaNotificaciones.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\WINDOWS\Documents\IAR\POO Pt.2\05-AbstraccionInterfaces\PracticaNotificaciones\obj\Debug\net10.0\PracticaNotificaciones.AssemblyInfoInputs.cache
+C:\Users\WINDOWS\Documents\IAR\POO Pt.2\05-AbstraccionInterfaces\PracticaNotificaciones\obj\Debug\net10.0\PracticaNotificaciones.AssemblyInfo.cs
+C:\Users\WINDOWS\Documents\IAR\POO Pt.2\05-AbstraccionInterfaces\PracticaNotificaciones\obj\Debug\net10.0\PracticaNotificaciones.csproj.CoreCompileInputs.cache
+C:\Users\WINDOWS\Documents\IAR\POO Pt.2\05-AbstraccionInterfaces\PracticaNotificaciones\obj\Debug\net10.0\PracticaNotificaciones.dll
+C:\Users\WINDOWS\Documents\IAR\POO Pt.2\05-AbstraccionInterfaces\PracticaNotificaciones\obj\Debug\net10.0\refint\PracticaNotificaciones.dll
+C:\Users\WINDOWS\Documents\IAR\POO Pt.2\05-AbstraccionInterfaces\PracticaNotificaciones\obj\Debug\net10.0\PracticaNotificaciones.pdb
+C:\Users\WINDOWS\Documents\IAR\POO Pt.2\05-AbstraccionInterfaces\PracticaNotificaciones\obj\Debug\net10.0\PracticaNotificaciones.genruntimeconfig.cache
+C:\Users\WINDOWS\Documents\IAR\POO Pt.2\05-AbstraccionInterfaces\PracticaNotificaciones\obj\Debug\net10.0\ref\PracticaNotificaciones.dll

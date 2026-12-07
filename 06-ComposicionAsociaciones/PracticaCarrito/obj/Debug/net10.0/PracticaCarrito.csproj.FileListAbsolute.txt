@@ -1,0 +1,14 @@
+C:\Users\WINDOWS\Documents\IAR\POO Pt.2\06-ComposicionAsociaciones\PracticaCarrito\bin\Debug\net10.0\PracticaCarrito.exe
+C:\Users\WINDOWS\Documents\IAR\POO Pt.2\06-ComposicionAsociaciones\PracticaCarrito\bin\Debug\net10.0\PracticaCarrito.deps.json
+C:\Users\WINDOWS\Documents\IAR\POO Pt.2\06-ComposicionAsociaciones\PracticaCarrito\bin\Debug\net10.0\PracticaCarrito.runtimeconfig.json
+C:\Users\WINDOWS\Documents\IAR\POO Pt.2\06-ComposicionAsociaciones\PracticaCarrito\bin\Debug\net10.0\PracticaCarrito.dll
+C:\Users\WINDOWS\Documents\IAR\POO Pt.2\06-ComposicionAsociaciones\PracticaCarrito\bin\Debug\net10.0\PracticaCarrito.pdb
+C:\Users\WINDOWS\Documents\IAR\POO Pt.2\06-ComposicionAsociaciones\PracticaCarrito\obj\Debug\net10.0\PracticaCarrito.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\WINDOWS\Documents\IAR\POO Pt.2\06-ComposicionAsociaciones\PracticaCarrito\obj\Debug\net10.0\PracticaCarrito.AssemblyInfoInputs.cache
+C:\Users\WINDOWS\Documents\IAR\POO Pt.2\06-ComposicionAsociaciones\PracticaCarrito\obj\Debug\net10.0\PracticaCarrito.AssemblyInfo.cs
+C:\Users\WINDOWS\Documents\IAR\POO Pt.2\06-ComposicionAsociaciones\PracticaCarrito\obj\Debug\net10.0\PracticaCarrito.csproj.CoreCompileInputs.cache
+C:\Users\WINDOWS\Documents\IAR\POO Pt.2\06-ComposicionAsociaciones\PracticaCarrito\obj\Debug\net10.0\PracticaCarrito.dll
+C:\Users\WINDOWS\Documents\IAR\POO Pt.2\06-ComposicionAsociaciones\PracticaCarrito\obj\Debug\net10.0\refint\PracticaCarrito.dll
+C:\Users\WINDOWS\Documents\IAR\POO Pt.2\06-ComposicionAsociaciones\PracticaCarrito\obj\Debug\net10.0\PracticaCarrito.pdb
+C:\Users\WINDOWS\Documents\IAR\POO Pt.2\06-ComposicionAsociaciones\PracticaCarrito\obj\Debug\net10.0\PracticaCarrito.genruntimeconfig.cache
+C:\Users\WINDOWS\Documents\IAR\POO Pt.2\06-ComposicionAsociaciones\PracticaCarrito\obj\Debug\net10.0\ref\PracticaCarrito.dll

@@ -1,0 +1,14 @@
+C:\Users\WINDOWS\Documents\IAR\POO Pt.2\04-Polimorfismo\Reto1SwitchPatrones\bin\Debug\net10.0\Reto1SwitchPatrones.exe
+C:\Users\WINDOWS\Documents\IAR\POO Pt.2\04-Polimorfismo\Reto1SwitchPatrones\bin\Debug\net10.0\Reto1SwitchPatrones.deps.json
+C:\Users\WINDOWS\Documents\IAR\POO Pt.2\04-Polimorfismo\Reto1SwitchPatrones\bin\Debug\net10.0\Reto1SwitchPatrones.runtimeconfig.json
+C:\Users\WINDOWS\Documents\IAR\POO Pt.2\04-Polimorfismo\Reto1SwitchPatrones\bin\Debug\net10.0\Reto1SwitchPatrones.dll
+C:\Users\WINDOWS\Documents\IAR\POO Pt.2\04-Polimorfismo\Reto1SwitchPatrones\bin\Debug\net10.0\Reto1SwitchPatrones.pdb
+C:\Users\WINDOWS\Documents\IAR\POO Pt.2\04-Polimorfismo\Reto1SwitchPatrones\obj\Debug\net10.0\Reto1SwitchPatrones.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\WINDOWS\Documents\IAR\POO Pt.2\04-Polimorfismo\Reto1SwitchPatrones\obj\Debug\net10.0\Reto1SwitchPatrones.AssemblyInfoInputs.cache
+C:\Users\WINDOWS\Documents\IAR\POO Pt.2\04-Polimorfismo\Reto1SwitchPatrones\obj\Debug\net10.0\Reto1SwitchPatrones.AssemblyInfo.cs
+C:\Users\WINDOWS\Documents\IAR\POO Pt.2\04-Polimorfismo\Reto1SwitchPatrones\obj\Debug\net10.0\Reto1SwitchPatrones.csproj.CoreCompileInputs.cache
+C:\Users\WINDOWS\Documents\IAR\POO Pt.2\04-Polimorfismo\Reto1SwitchPatrones\obj\Debug\net10.0\Reto1SwitchPatrones.dll
+C:\Users\WINDOWS\Documents\IAR\POO Pt.2\04-Polimorfismo\Reto1SwitchPatrones\obj\Debug\net10.0\refint\Reto1SwitchPatrones.dll
+C:\Users\WINDOWS\Documents\IAR\POO Pt.2\04-Polimorfismo\Reto1SwitchPatrones\obj\Debug\net10.0\Reto1SwitchPatrones.pdb
+C:\Users\WINDOWS\Documents\IAR\POO Pt.2\04-Polimorfismo\Reto1SwitchPatrones\obj\Debug\net10.0\Reto1SwitchPatrones.genruntimeconfig.cache
+C:\Users\WINDOWS\Documents\IAR\POO Pt.2\04-Polimorfismo\Reto1SwitchPatrones\obj\Debug\net10.0\ref\Reto1SwitchPatrones.dll

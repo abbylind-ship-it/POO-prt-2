@@ -1,0 +1,14 @@
+C:\Users\WINDOWS\Documents\IAR\POO Pt.2\05-AbstraccionInterfaces\Reto2Robot\bin\Debug\net10.0\Reto2Robot.exe
+C:\Users\WINDOWS\Documents\IAR\POO Pt.2\05-AbstraccionInterfaces\Reto2Robot\bin\Debug\net10.0\Reto2Robot.deps.json
+C:\Users\WINDOWS\Documents\IAR\POO Pt.2\05-AbstraccionInterfaces\Reto2Robot\bin\Debug\net10.0\Reto2Robot.runtimeconfig.json
+C:\Users\WINDOWS\Documents\IAR\POO Pt.2\05-AbstraccionInterfaces\Reto2Robot\bin\Debug\net10.0\Reto2Robot.dll
+C:\Users\WINDOWS\Documents\IAR\POO Pt.2\05-AbstraccionInterfaces\Reto2Robot\bin\Debug\net10.0\Reto2Robot.pdb
+C:\Users\WINDOWS\Documents\IAR\POO Pt.2\05-AbstraccionInterfaces\Reto2Robot\obj\Debug\net10.0\Reto2Robot.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\WINDOWS\Documents\IAR\POO Pt.2\05-AbstraccionInterfaces\Reto2Robot\obj\Debug\net10.0\Reto2Robot.AssemblyInfoInputs.cache
+C:\Users\WINDOWS\Documents\IAR\POO Pt.2\05-AbstraccionInterfaces\Reto2Robot\obj\Debug\net10.0\Reto2Robot.AssemblyInfo.cs
+C:\Users\WINDOWS\Documents\IAR\POO Pt.2\05-AbstraccionInterfaces\Reto2Robot\obj\Debug\net10.0\Reto2Robot.csproj.CoreCompileInputs.cache
+C:\Users\WINDOWS\Documents\IAR\POO Pt.2\05-AbstraccionInterfaces\Reto2Robot\obj\Debug\net10.0\Reto2Robot.dll
+C:\Users\WINDOWS\Documents\IAR\POO Pt.2\05-AbstraccionInterfaces\Reto2Robot\obj\Debug\net10.0\refint\Reto2Robot.dll
+C:\Users\WINDOWS\Documents\IAR\POO Pt.2\05-AbstraccionInterfaces\Reto2Robot\obj\Debug\net10.0\Reto2Robot.pdb
+C:\Users\WINDOWS\Documents\IAR\POO Pt.2\05-AbstraccionInterfaces\Reto2Robot\obj\Debug\net10.0\Reto2Robot.genruntimeconfig.cache
+C:\Users\WINDOWS\Documents\IAR\POO Pt.2\05-AbstraccionInterfaces\Reto2Robot\obj\Debug\net10.0\ref\Reto2Robot.dll

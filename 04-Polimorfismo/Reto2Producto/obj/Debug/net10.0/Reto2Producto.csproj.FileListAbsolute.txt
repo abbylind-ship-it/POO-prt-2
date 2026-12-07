@@ -1,0 +1,14 @@
+C:\Users\WINDOWS\Documents\IAR\POO Pt.2\04-Polimorfismo\Reto2Producto\bin\Debug\net10.0\Reto2Producto.exe
+C:\Users\WINDOWS\Documents\IAR\POO Pt.2\04-Polimorfismo\Reto2Producto\bin\Debug\net10.0\Reto2Producto.deps.json
+C:\Users\WINDOWS\Documents\IAR\POO Pt.2\04-Polimorfismo\Reto2Producto\bin\Debug\net10.0\Reto2Producto.runtimeconfig.json
+C:\Users\WINDOWS\Documents\IAR\POO Pt.2\04-Polimorfismo\Reto2Producto\bin\Debug\net10.0\Reto2Producto.dll
+C:\Users\WINDOWS\Documents\IAR\POO Pt.2\04-Polimorfismo\Reto2Producto\bin\Debug\net10.0\Reto2Producto.pdb
+C:\Users\WINDOWS\Documents\IAR\POO Pt.2\04-Polimorfismo\Reto2Producto\obj\Debug\net10.0\Reto2Producto.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\WINDOWS\Documents\IAR\POO Pt.2\04-Polimorfismo\Reto2Producto\obj\Debug\net10.0\Reto2Producto.AssemblyInfoInputs.cache
+C:\Users\WINDOWS\Documents\IAR\POO Pt.2\04-Polimorfismo\Reto2Producto\obj\Debug\net10.0\Reto2Producto.AssemblyInfo.cs
+C:\Users\WINDOWS\Documents\IAR\POO Pt.2\04-Polimorfismo\Reto2Producto\obj\Debug\net10.0\Reto2Producto.csproj.CoreCompileInputs.cache
+C:\Users\WINDOWS\Documents\IAR\POO Pt.2\04-Polimorfismo\Reto2Producto\obj\Debug\net10.0\Reto2Producto.dll
+C:\Users\WINDOWS\Documents\IAR\POO Pt.2\04-Polimorfismo\Reto2Producto\obj\Debug\net10.0\refint\Reto2Producto.dll
+C:\Users\WINDOWS\Documents\IAR\POO Pt.2\04-Polimorfismo\Reto2Producto\obj\Debug\net10.0\Reto2Producto.pdb
+C:\Users\WINDOWS\Documents\IAR\POO Pt.2\04-Polimorfismo\Reto2Producto\obj\Debug\net10.0\Reto2Producto.genruntimeconfig.cache
+C:\Users\WINDOWS\Documents\IAR\POO Pt.2\04-Polimorfismo\Reto2Producto\obj\Debug\net10.0\ref\Reto2Producto.dll

@@ -1,0 +1,14 @@
+C:\Users\WINDOWS\Documents\IAR\POO Pt.2\05-AbstraccionInterfaces\Reto1Descontable\bin\Debug\net10.0\Reto1Descontable.exe
+C:\Users\WINDOWS\Documents\IAR\POO Pt.2\05-AbstraccionInterfaces\Reto1Descontable\bin\Debug\net10.0\Reto1Descontable.deps.json
+C:\Users\WINDOWS\Documents\IAR\POO Pt.2\05-AbstraccionInterfaces\Reto1Descontable\bin\Debug\net10.0\Reto1Descontable.runtimeconfig.json
+C:\Users\WINDOWS\Documents\IAR\POO Pt.2\05-AbstraccionInterfaces\Reto1Descontable\bin\Debug\net10.0\Reto1Descontable.dll
+C:\Users\WINDOWS\Documents\IAR\POO Pt.2\05-AbstraccionInterfaces\Reto1Descontable\bin\Debug\net10.0\Reto1Descontable.pdb
+C:\Users\WINDOWS\Documents\IAR\POO Pt.2\05-AbstraccionInterfaces\Reto1Descontable\obj\Debug\net10.0\Reto1Descontable.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\WINDOWS\Documents\IAR\POO Pt.2\05-AbstraccionInterfaces\Reto1Descontable\obj\Debug\net10.0\Reto1Descontable.AssemblyInfoInputs.cache
+C:\Users\WINDOWS\Documents\IAR\POO Pt.2\05-AbstraccionInterfaces\Reto1Descontable\obj\Debug\net10.0\Reto1Descontable.AssemblyInfo.cs
+C:\Users\WINDOWS\Documents\IAR\POO Pt.2\05-AbstraccionInterfaces\Reto1Descontable\obj\Debug\net10.0\Reto1Descontable.csproj.CoreCompileInputs.cache
+C:\Users\WINDOWS\Documents\IAR\POO Pt.2\05-AbstraccionInterfaces\Reto1Descontable\obj\Debug\net10.0\Reto1Descontable.dll
+C:\Users\WINDOWS\Documents\IAR\POO Pt.2\05-AbstraccionInterfaces\Reto1Descontable\obj\Debug\net10.0\refint\Reto1Descontable.dll
+C:\Users\WINDOWS\Documents\IAR\POO Pt.2\05-AbstraccionInterfaces\Reto1Descontable\obj\Debug\net10.0\Reto1Descontable.pdb
+C:\Users\WINDOWS\Documents\IAR\POO Pt.2\05-AbstraccionInterfaces\Reto1Descontable\obj\Debug\net10.0\Reto1Descontable.genruntimeconfig.cache
+C:\Users\WINDOWS\Documents\IAR\POO Pt.2\05-AbstraccionInterfaces\Reto1Descontable\obj\Debug\net10.0\ref\Reto1Descontable.dll
